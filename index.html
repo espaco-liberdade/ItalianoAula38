@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 38</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 38: Um Debate sobre Atualidades 🇮🇹<br>(Un Dibattito sull'Attualità)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 38. Agora que você já constrói frases complexas, é hora de usá-las para interagir de forma mais profunda. Na aula de hoje, vamos entrar no mundo dos debates sobre <strong>mídia e sociedade</strong>. O foco será aprender as expressões fundamentais para <strong>expressar e defender opiniões, concordar e discordar</strong>. Dominar esta habilidade é o que define um falante de nível B2: não apenas comunicar fatos, mas também interagir com as ideias dos outros. Ao final desta aula, você se sentirá mais preparado para participar de discussões e expressar seu ponto de vista com clareza e confiança. <em>Sei d'accordo? Iniziamo!</em> (Você concorda? Vamos começar!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Debate e Opinião</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'opinione</strong> <button class="audio-button" onclick="playAudio('L\'opinione')">🔊</button></td>
+    <td>A opinião<br><span class="ipa">/lo.piˈnjo.ne/</span><br><span class="pronuncia-guia">(Lo-pi-NIÔ-ne)</span></td>
+    <td><strong>Il vantaggio</strong> <button class="audio-button" onclick="playAudio('Il vantaggio')">🔊</button></td>
+    <td>A vantagem<br><span class="ipa">/il vanˈtad.dʒo/</span><br><span class="pronuncia-guia">(Il van-TÁ-djo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il punto di vista</strong> <button class="audio-button" onclick="playAudio('Il punto di vista')">🔊</button></td>
+    <td>O ponto de vista<br><span class="ipa">/il ˈpun.to di ˈvi.sta/</span><br><span class="pronuncia-guia">(Il PÚN-to di VÍS-ta)</span></td>
+    <td><strong>Lo svantaggio</strong> <button class="audio-button" onclick="playAudio('Lo svantaggio')">🔊</button></td>
+    <td>A desvantagem<br><span class="ipa">/lo zvanˈtad.dʒo/</span><br><span class="pronuncia-guia">(Lo zvan-TÁ-djo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'accordo</strong> <button class="audio-button" onclick="playAudio('L\'accordo')">🔊</button></td>
+    <td>O acordo<br><span class="ipa">/lakˈkɔr.do/</span><br><span class="pronuncia-guia">(Lak-CÓR-do)</span></td>
+    <td><strong>La questione / Il problema</strong> <button class="audio-button" onclick="playAudio('La questione')">🔊</button></td>
+    <td>A questão / O problema<br><span class="ipa">/la kweˈstjo.ne/</span><br><span class="pronuncia-guia">(La ques-TIÔ-ne)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il disaccordo</strong> <button class="audio-button" onclick="playAudio('Il disaccordo')">🔊</button></td>
+    <td>O desacordo<br><span class="ipa">/il di.zakˈkɔr.do/</span><br><span class="pronuncia-guia">(Il di-zak-CÓR-do)</span></td>
+    <td><strong>L'argomento</strong> <button class="audio-button" onclick="playAudio('L\'argomento')">🔊</button></td>
+    <td>O assunto, o argumento<br><span class="ipa">/lar.ɡoˈmen.to/</span><br><span class="pronuncia-guia">(Lar-go-MÊN-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il dibattito</strong> <button class="audio-button" onclick="playAudio('Il dibattito')">🔊</button></td>
+    <td>O debate<br><span class="ipa">/il diˈbat.ti.to/</span><br><span class="pronuncia-guia">(Il di-BÁT-ti-to)</span></td>
+    <td><strong>La discussione</strong> <button class="audio-button" onclick="playAudio('La discussione')">🔊</button></td>
+    <td>A discussão<br><span class="ipa">/la di.skusˈsjo.ne/</span><br><span class="pronuncia-guia">(La dis-cus-SIÔ-ne)</span></td>
+  </tr>
+   <tr>
+    <td><strong>I social media / I social network</strong> <button class="audio-button" onclick="playAudio('I social media')">🔊</button></td>
+    <td>As mídias sociais<br><span class="ipa">/i ˈsɔ.ʃal ˈmi.dja/</span><br><span class="pronuncia-guia">(I sô-cial mí-dia)</span></td>
+    <td><strong>L'informazione</strong> <button class="audio-button" onclick="playAudio('L\'informazione')">🔊</button></td>
+    <td>A informação<br><span class="ipa">/lin.for.matˈtsjo.ne/</span><br><span class="pronuncia-guia">(Lin-for-ma-TSIÔ-ne)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La televisione</strong> <button class="audio-button" onclick="playAudio('La televisione')">🔊</button></td>
+    <td>A televisão<br><span class="ipa">/la te.le.viˈzjo.ne/</span><br><span class="pronuncia-guia">(La te-le-vi-ZIÔ-ne)</span></td>
+    <td><strong>La notizia falsa (fake news)</strong> <button class="audio-button" onclick="playAudio('La notizia falsa')">🔊</button></td>
+    <td>A notícia falsa<br><span class="ipa">/la noˈtit.tsja ˈfal.sa/</span><br><span class="pronuncia-guia">(La no-TÍT-tsia FÁL-sa)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Internet</strong> <button class="audio-button" onclick="playAudio('Internet')">🔊</button></td>
+    <td>A internet<br><span class="ipa">/ˈin.ter.net/</span><br><span class="pronuncia-guia">(ÍN-ter-net)</span></td>
+    <td><strong>Convincere</strong> <button class="audio-button" onclick="playAudio('Convincere')">🔊</button></td>
+    <td>Convencer<br><span class="ipa">/konˈvin.tʃe.re/</span><br><span class="pronuncia-guia">(Con-VÍN-tche-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La società</strong> <button class="audio-button" onclick="playAudio('La società')">🔊</button></td>
+    <td>A sociedade<br><span class="ipa">/la so.tʃeˈta/</span><br><span class="pronuncia-guia">(La so-tche-TÁ)</span></td>
+    <td><strong>Sostenere</strong> <button class="audio-button" onclick="playAudio('Sostenere')">🔊</button></td>
+    <td>Sustentar, Apoiar<br><span class="ipa">/so.steˈne.re/</span><br><span class="pronuncia-guia">(Sos-te-NÊ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'attualità</strong> <button class="audio-button" onclick="playAudio('L\'attualità')">🔊</button></td>
+    <td>As atualidades<br><span class="ipa">/lat.twa.liˈta/</span><br><span class="pronuncia-guia">(Lat-tua-li-TÁ)</span></td>
+    <td><strong>Dipende</strong> <button class="audio-button" onclick="playAudio('Dipende')">🔊</button></td>
+    <td>Depende<br><span class="ipa">/diˈpɛn.de/</span><br><span class="pronuncia-guia">(Di-PÊN-de)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial: L'Arte del Dibattito</h2>
+<div class="nota-gramatical">
+  <h4>💡 Come Esprimere un'Opinione (Como Expressar uma Opinião)</h4>
+  <p>Para iniciar sua fala e deixar claro que você está expressando um ponto de vista pessoal, use estas expressões:</p>
+   <table>
+    <tr><th>Espressione + Áudio</th><th>Tradução</th><th>Esempio</th></tr>
+    <tr><td><strong>Secondo me...</strong> <button class="audio-button" onclick="playAudio('Secondo me')">🔊</button></td><td>Na minha opinião...</td><td><strong>Secondo me</strong>, i social network sono utili.</td></tr>
+    <tr><td><strong>Per me...</strong> <button class="audio-button" onclick="playAudio('Per me')">🔊</button></td><td>Para mim...</td><td><strong>Per me</strong>, la televisione è noiosa.</td></tr>
+    <tr><td><strong>Penso che... / Credo che...</strong> <button class="audio-button" onclick="playAudio('Penso che')">🔊</button></td><td>Penso que... / Acredito que...</td><td><strong>Penso che</strong> tu abbia ragione.</td></tr>
+    <tr><td><strong>Mi sembra che...</strong> <button class="audio-button" onclick="playAudio('Mi sembra che')">🔊</button></td><td>Me parece que...</td><td><strong>Mi sembra che</strong> la situazione stia migliorando.</td></tr>
+  </table>
+  <p><strong>Atenção:</strong> Muitas destas expressões (<em>penso che, credo che, mi sembra che</em>) exigem o uso do <strong>Congiuntivo</strong> (Subjuntivo), que será o tema da nossa próxima aula! Por enquanto, foque em reconhecer e usar as expressões mais diretas como <em>"Secondo me"</em>.</p>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Come Esprimere Accordo e Disaccordo (Como Expressar Acordo e Desacordo)</h4>
+    <p>Interagir com a opinião dos outros é a essência de um debate.</p>
+    <h4>Per essere d'accordo (Para concordar)</h4>
+    <table>
+        <tr><th>Espressione + Áudio</th><th>Tradução</th></tr>
+        <tr><td><strong>Sono d'accordo.</strong> <button class="audio-button" onclick="playAudio('Sono d\'accordo.')">🔊</button></td><td>Estou de acordo.</td></tr>
+        <tr><td><strong>Hai ragione. / Ha ragione.</strong> <button class="audio-button" onclick="playAudio('Hai ragione.')">🔊</button></td><td>Você tem razão. (informal/formal)</td></tr>
+        <tr><td><strong>È vero. / È proprio vero.</strong> <button class="audio-button" onclick="playAudio('È vero.')">🔊</button></td><td>É verdade. / É bem verdade.</td></tr>
+        <tr><td><strong>Certo. / Certamente.</strong> <button class="audio-button" onclick="playAudio('Certo.')">🔊</button></td><td>Claro. / Certamente.</td></tr>
+        <tr><td><strong>Anch'io la penso così.</strong> <button class="audio-button" onclick="playAudio('Anch\'io la penso così.')">🔊</button></td><td>Eu também penso assim.</td></tr>
+    </table>
+
+    <h4>Per essere in disaccordo (Para discordar)</h4>
+    <table>
+        <tr><th>Espressione + Áudio</th><th>Tradução</th></tr>
+        <tr><td><strong>Non sono d'accordo.</strong> <button class="audio-button" onclick="playAudio('Non sono d\'accordo.')">🔊</button></td><td>Não estou de acordo.</td></tr>
+        <tr><td><strong>Non credo. / Non penso.</strong> <button class="audio-button" onclick="playAudio('Non credo.')">🔊</button></td><td>Não acredito. / Não penso.</td></tr>
+        <tr><td><strong>Sì, però... / Capisco, ma...</strong> <button class="audio-button" onclick="playAudio('Sì, però...')">🔊</button></td><td>Sim, porém... / Entendo, mas... (forma mais branda)</td></tr>
+        <tr><td><strong>Secondo me ti sbagli.</strong> <button class="audio-button" onclick="playAudio('Secondo me ti sbagli.')">🔊</button></td><td>Na minha opinião, você está errado.</td></tr>
+        <tr><td><strong>Non è proprio così.</strong> <button class="audio-button" onclick="playAudio('Non è proprio così.')">🔊</button></td><td>Não é bem assim.</td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Secondo me, i social media hanno cambiato la società. <button class="audio-button" onclick="playAudio('Secondo me, i social media hanno cambiato la società.')">🔊</button></td><td><span class="ipa">/seˈkon.do me i ˈsɔ.ʃal ˈmi.dja ˈan.no kamˈbja.to la so.tʃeˈta/</span><br><span class="pronuncia-guia">(Se-CÔN-do mé, i sô-cial mí-dia ÁN-no cam-BIÁ-to la so-tche-TÁ)</span></td><td>Na minha opinião, as mídias sociais mudaram a sociedade.</td></tr>
+    <tr><td>2. Sono d'accordo, hanno molti vantaggi. <button class="audio-button" onclick="playAudio('Sono d\'accordo, hanno molti vantaggi.')">🔊</button></td><td><span class="ipa">/ˈso.no dakˈkɔr.do ˈan.no ˈmol.ti vanˈtad.dʒi/</span><br><span class="pronuncia-guia">(SÔ-no dak-CÓR-do, ÁN-no MÓL-ti van-TÁ-dji)</span></td><td>Concordo, elas têm muitas vantagens.</td></tr>
+    <tr><td>3. Sì, però credo che abbiano anche degli svantaggi. <button class="audio-button" onclick="playAudio('Sì, però credo che abbiano anche degli svantaggi.')">🔊</button></td><td><span class="ipa">/ˈsi peˈrɔ ˈkre.do ke ˈab.bja.no ˈaŋ.ke deʎ.ʎi zvanˈtad.dʒi/</span><br><span class="pronuncia-guia">(Sì, pe-RÓ CRÊ-do ke ÁB-bia-no ÁN-ke de-lhi zvan-TÁ-dji)</span></td><td>Sim, porém acredito que elas também tenham desvantagens.</td></tr>
+    <tr><td>4. Hai ragione, per esempio le notizie false. <button class="audio-button" onclick="playAudio('Hai ragione, per esempio le notizie false.')">🔊</button></td><td><span class="ipa">/ˈai raˈdʒo.ne per eˈzɛm.pjo le noˈtit.tsje ˈfal.se/</span><br><span class="pronuncia-guia">(Ái ra-DJÔ-ne, per e-ZÊM-pio le no-TÍT-tsie FÁL-se)</span></td><td>Você tem razão, por exemplo as notícias falsas.</td></tr>
+    <tr><td>5. Non sono d'accordo con te su questa questione. <button class="audio-button" onclick="playAudio('Non sono d\'accordo con te su questa questione.')">🔊</button></td><td><span class="ipa">/non ˈso.no dakˈkɔr.do kon te su ˈkwe.sta kweˈstjo.ne/</span><br><span class="pronuncia-guia">(Non SÔ-no dak-CÓR-do con té su QUÊS-ta ques-TIÔ-ne)</span></td><td>Não concordo com você sobre esta questão.</td></tr>
+    <tr><td>6. Penso che tu ti stia sbagliando. <button class="audio-button" onclick="playAudio('Penso che tu ti stia sbagliando.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke tu ti ˈsti.a zbaʎˈʎan.do/</span><br><span class="pronuncia-guia">(PÊN-so ke tu ti STÍ-a zba-LHIÁN-do)</span></td><td>Penso que você está se enganando.</td></tr>
+    <tr><td>7. Non è vero che la televisione è morta. <button class="audio-button" onclick="playAudio('Non è vero che la televisione è morta.')">🔊</button></td><td><span class="ipa">/non ɛ ˈvɛ.ro ke la te.le.viˈzjo.ne ɛ ˈmɔr.ta/</span><br><span class="pronuncia-guia">(Non é VÊ-ro ke la te-le-vi-ZIÔ-ne é MÓR-ta)</span></td><td>Não é verdade que a televisão morreu.</td></tr>
+    <tr><td>8. Per me, ha ancora un ruolo importante nell'informazione. <button class="audio-button" onclick="playAudio('Per me, ha ancora un ruolo importante nell\'informazione.')">🔊</button></td><td><span class="ipa">/per me a anˈko.ra un ˈrwɔ.lo im.porˈtan.te nel.lin.for.matˈtsjo.ne/</span><br><span class="pronuncia-guia">(Per mé, á an-CÔ-ra un RUÔ-lo im-por-TÁN-te nel-lin-for-ma-TSIÔ-ne)</span></td><td>Para mim, ela ainda tem um papel importante na informação.</td></tr>
+    <tr><td>9. Capisco il tuo punto di vista, ma non la penso così. <button class="audio-button" onclick="playAudio('Capisco il tuo punto di vista, ma non la penso così.')">🔊</button></td><td><span class="ipa">/kaˈpi.sko il ˈtu.o ˈpun.to di ˈvi.sta ma non la ˈpɛn.so koˈsi/</span><br><span class="pronuncia-guia">(Ca-PÍS-co il TÚ-o PÚN-to di VÍS-ta, ma non la PÊN-so co-ZÍ)</span></td><td>Entendo seu ponto de vista, mas não penso assim.</td></tr>
+    <tr><td>10. A mio parere, internet è una fonte di informazione migliore. <button class="audio-button" onclick="playAudio('A mio parere, internet è una fonte di informazione migliore.')">🔊</button></td><td><span class="ipa">/a ˈmi.o paˈre.re ˈin.ter.net ɛ ˈu.na ˈfon.te di in.for.matˈtsjo.ne miʎˈʎo.re/</span><br><span class="pronuncia-guia">(A MÍ-o pa-RÊ-re, ÍN-ter-net é Ú-na FÔN-te di in-for-ma-TSIÔ-ne mi-LHÔ-re)</span></td><td>Na minha opinião (a meu ver), a internet é uma fonte de informação melhor.</td></tr>
+    <tr><td>11. Sono assolutamente d'accordo. <button class="audio-button" onclick="playAudio('Sono assolutamente d\'accordo.')">🔊</button></td><td><span class="ipa">/ˈso.no as.so.lu.taˈmen.te dakˈkɔr.do/</span><br><span class="pronuncia-guia">(SÔ-no as-so-lu-ta-MÊN-te dak-CÓR-do)</span></td><td>Estou absolutamente de acordo.</td></tr>
+    <tr><td>12. Non sono per niente d'accordo. <button class="audio-button" onclick="playAudio('Non sono per niente d\'accordo.')">🔊</button></td><td><span class="ipa">/non ˈso.no per ˈnjɛn.te dakˈkɔr.do/</span><br><span class="pronuncia-guia">(Non SÔ-no per NIÊN-te dak-CÓR-do)</span></td><td>Não estou nem um pouco de acordo.</td></tr>
+    <tr><td>13. È proprio come dici tu. <button class="audio-button" onclick="playAudio('È proprio come dici tu.')">🔊</button></td><td><span class="ipa">/ɛ ˈprɔ.prjo ˈko.me ˈdi.tʃi ˈtu/</span><br><span class="pronuncia-guia">(É PRÓ-prio CÔ-me DÍ-tchi tu)</span></td><td>É exatamente como você diz.</td></tr>
+    <tr><td>14. Io la vedo in modo diverso. <button class="audio-button" onclick="playAudio('Io la vedo in modo diverso.')">🔊</button></td><td><span class="ipa">/ˈi.o la ˈve.do in ˈmɔ.do diˈvɛr.so/</span><br><span class="pronuncia-guia">(Í-o la VÊ-do in MÓ-do di-VÉR-so)</span></td><td>Eu vejo isso de modo diferente.</td></tr>
+    <tr><td>15. Credo che questo sia un argomento molto complesso. <button class="audio-button" onclick="playAudio('Credo che questo sia un argomento molto complesso.')">🔊</button></td><td><span class="ipa">/ˈkre.do ke ˈkwe.sto ˈsi.a un ar.ɡoˈmen.to ˈmol.to komˈplɛs.so/</span><br><span class="pronuncia-guia">(CRÊ-do ke QUÊS-to SÍ-a un ar-go-MÊN-to MÓL-to com-PLÉS-so)</span></td><td>Acredito que este seja um assunto muito complexo.</td></tr>
+    <tr><td>16. Certamente, ci sono molti punti di vista. <button class="audio-button" onclick="playAudio('Certamente, ci sono molti punti di vista.')">🔊</button></td><td><span class="ipa">/tʃer.taˈmen.te tʃi ˈso.no ˈmol.ti ˈpun.ti di ˈvi.sta/</span><br><span class="pronuncia-guia">(Tcher-ta-MÊN-te, tchi SÔ-no MÓL-ti PÚN-ti di VÍS-ta)</span></td><td>Certamente, há muitos pontos de vista.</td></tr>
+    <tr><td>17. Penso che la privacy online sia un diritto fondamentale. <button class="audio-button" onclick="playAudio('Penso che la privacy online sia un diritto fondamentale.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke la ˈprai.va.si onˈlain ˈsi.a un diˈrit.to fon.da.menˈta.le/</span><br><span class="pronuncia-guia">(PÊN-so ke la PRÁI-va-si on-LÁIN SÍ-a un di-RÍT-to fon-da-men-TÁ-le)</span></td><td>Penso que a privacidade online seja um direito fundamental.</td></tr>
+    <tr><td>18. Sono d'accordo fino a un certo punto. <button class="audio-button" onclick="playAudio('Sono d\'accordo fino a un certo punto.')">🔊</button></td><td><span class="ipa">/ˈso.no dakˈkɔr.do ˈfi.no a un ˈtʃɛr.to ˈpun.to/</span><br><span class="pronuncia-guia">(SÔ-no dak-CÓR-do FÍ-no a un TCHÉR-to PÚN-to)</span></td><td>Concordo até certo ponto.</td></tr>
+    <tr><td>19. Non sono convinto che questa sia la soluzione migliore. <button class="audio-button" onclick="playAudio('Non sono convinto che questa sia la soluzione migliore.')">🔊</button></td><td><span class="ipa">/non ˈso.no konˈvin.to ke ˈkwe.sta ˈsi.a la so.lutˈtsjo.ne miʎˈʎo.re/</span><br><span class="pronuncia-guia">(Non SÔ-no con-VÍN-to ke QUÊS-ta SÍ-a la so-lu-TSIÔ-ne mi-LHÔ-re)</span></td><td>Não estou convencido de que esta seja a melhor solução.</td></tr>
+    <tr><td>20. Forse hai ragione, ma dobbiamo considerare anche altri fattori. <button class="audio-button" onclick="playAudio('Forse hai ragione, ma dobbiamo considerare anche altri fattori.')">🔊</button></td><td><span class="ipa">/ˈfor.se ˈai raˈdʒo.ne ma dobˈbja.mo kon.si.deˈra.re ˈaŋ.ke ˈal.tri fatˈto.ri/</span><br><span class="pronuncia-guia">(FÓR-se ái ra-DJÔ-ne, ma dob-BIÁ-mo con-si-de-RÁ-re ÁN-ke ÁL-tri fat-TÔ-ri)</span></td><td>Talvez você tenha razão, mas temos que considerar também outros fatores.</td></tr>
+    <tr><td>21. A mio avviso, la situazione è più complicata di così. <button class="audio-button" onclick="playAudio('A mio avviso, la situazione è più complicata di così.')">🔊</button></td><td><span class="ipa">/a ˈmi.o avˈvi.zo la si.twatˈtsjo.ne ɛ ˈpju kom.pliˈka.ta di koˈsi/</span><br><span class="pronuncia-guia">(A MÍ-o av-VÍ-zo, la si-tua-TSIÔ-ne é piú com-pli-CÁ-ta di co-ZÍ)</span></td><td>A meu ver, a situação é mais complicada que isso.</td></tr>
+    <tr><td>22. Non c'è dubbio che l'informazione online sia più veloce. <button class="audio-button" onclick="playAudio('Non c\'è dubbio che l\'informazione online sia più veloce.')">🔊</button></td><td><span class="ipa">/non tʃɛ ˈdub.bjo ke lin.for.matˈtsjo.ne onˈlain ˈsi.a ˈpju veˈlo.tʃe/</span><br><span class="pronuncia-guia">(Non tché DÚB-bio ke lin-for-ma-TSIÔ-ne on-LÁIN SÍ-a piú ve-LÔ-tche)</span></td><td>Não há dúvida de que a informação online é mais rápida.</td></tr>
+    <tr><td>23. Da un lato è vero, dall'altro lato però... <button class="audio-button" onclick="playAudio('Da un lato è vero, dall\'altro lato però...')">🔊</button></td><td><span class="ipa">/da un ˈla.to ɛ ˈvɛ.ro dalˈlal.tro ˈla.to peˈrɔ/</span><br><span class="pronuncia-guia">(Da un LÁ-to é VÊ-ro, dal-LÁL-tro LÁ-to pe-RÓ...)</span></td><td>Por um lado é verdade, mas por outro lado...</td></tr>
+    <tr><td>24. Dobbiamo analizzare i pro e i contro. <button class="audio-button" onclick="playAudio('Dobbiamo analizzare i pro e i contro.')">🔊</button></td><td><span class="ipa">/dobˈbja.mo a.na.lidˈdza.re i pro e i ˈkon.tro/</span><br><span class="pronuncia-guia">(Dob-BIÁ-mo a-na-li-DZÁ-re i pró e i CÔN-tro)</span></td><td>Temos que analisar os prós e os contras.</td></tr>
+    <tr><td>25. La penso esattamente come te. <button class="audio-button" onclick="playAudio('La penso esattamente come te.')">🔊</button></td><td><span class="ipa">/la ˈpɛn.so e.zat.taˈmen.te ˈko.me te/</span><br><span class="pronuncia-guia">(La PÊN-so e-zat-ta-MÊN-te CÔ-me té)</span></td><td>Penso exatamente como você.</td></tr>
+    <tr><td>26. Su questo punto, mi trovi completamente d'accordo. <button class="audio-button" onclick="playAudio('Su questo punto, mi trovi completamente d\'accordo.')">🔊</button></td><td><span class="ipa">/su ˈkwe.sto ˈpun.to mi ˈtrɔ.vi kom.ple.taˈmen.te dakˈkɔr.do/</span><br><span class="pronuncia-guia">(Su QUÊS-to PÚN-to, mi TRÓ-vi com-ple-ta-MÊN-te dak-CÓR-do)</span></td><td>Neste ponto, você me encontra completamente de acordo.</td></tr>
+    <tr><td>27. Non sono per niente convinto. <button class="audio-button" onclick="playAudio('Non sono per niente convinto.')">🔊</button></td><td><span class="ipa">/non ˈso.no per ˈnjɛn.te konˈvin.to/</span><br><span class="pronuncia-guia">(Non SÔ-no per NIÊN-te con-VÍN-to)</span></td><td>Não estou nem um pouco convencido.</td></tr>
+    <tr><td>28. Credo che sia un'esagerazione. <button class="audio-button" onclick="playAudio('Credo che sia un\'esagerazione.')">🔊</button></td><td><span class="ipa">/ˈkre.do ke ˈsi.a u.ne.za.dʒe.ratˈtsjo.ne/</span><br><span class="pronuncia-guia">(CRÊ-do ke SÍ-a u-ne-za-dje-ra-TSIÔ-ne)</span></td><td>Acredito que seja um exagero.</td></tr>
+    <tr><td>29. Hai considerato la possibilità che... ? <button class="audio-button" onclick="playAudio('Hai considerato la possibilità che... ?')">🔊</button></td><td><span class="ipa">/ˈai kon.si.deˈra.to la pos.si.bi.liˈta ke/</span><br><span class="pronuncia-guia">(Ái con-si-de-RÁ-to la pos-si-bi-li-TÁ ke...?)</span></td><td>Você considerou a possibilidade de que...?</td></tr>
+    <tr><td>30. Il problema è che non tutti la pensano così. <button class="audio-button" onclick="playAudio('Il problema è che non tutti la pensano così.')">🔊</button></td><td><span class="ipa">/il proˈblɛ.ma ɛ ke non ˈtut.ti la ˈpɛn.sa.no koˈsi/</span><br><span class="pronuncia-guia">(Il pro-BLÉ-ma é ke non TÚT-ti la PÊN-sa-no co-ZÍ)</span></td><td>O problema é que nem todos pensam assim.</td></tr>
+    <tr><td>31. È un'ottima osservazione. <button class="audio-button" onclick="playAudio('È un\'ottima osservazione.')">🔊</button></td><td><span class="ipa">/ɛ uˈnɔt.ti.ma os.ser.vatˈtsjo.ne/</span><br><span class="pronuncia-guia">(É u-NÓT-ti-ma os-ser-va-TSIÔ-ne)</span></td><td>É uma ótima observação.</td></tr>
+    <tr><td>32. Non avevo considerato questo aspetto. <button class="audio-button" onclick="playAudio('Non avevo considerato questo aspetto.')">🔊</button></td><td><span class="ipa">/non aˈve.vo kon.si.deˈra.to ˈkwe.sto aˈspɛt.to/</span><br><span class="pronuncia-guia">(Non a-VÊ-vo con-si-de-RÁ-to QUÊS-to as-PÉT-to)</span></td><td>Eu não tinha considerado este aspecto.</td></tr>
+    <tr><td>33. Mi sembra una buona soluzione. <button class="audio-button" onclick="playAudio('Mi sembra una buona soluzione.')">🔊</button></td><td><span class="ipa">/mi ˈsem.bra ˈu.na ˈbwɔ.na so.lutˈtsjo.ne/</span><br><span class="pronuncia-guia">(Mi SÊM-bra Ú-na BUÔ-na so-lu-TSIÔ-ne)</span></td><td>Me parece uma boa solução.</td></tr>
+    <tr><td>34. Non sono sicuro che funzionerà. <button class="audio-button" onclick="playAudio('Non sono sicuro che funzionerà.')">🔊</button></td><td><span class="ipa">/non ˈso.no siˈku.ro ke fun.tsjo.neˈra/</span><br><span class="pronuncia-guia">(Non SÔ-no si-CÚ-ro ke fun-tsio-ne-RÁ)</span></td><td>Não tenho certeza de que funcionará.</td></tr>
+    <tr><td>35. Dipende dai punti di vista. <button class="audio-button" onclick="playAudio('Dipende dai punti di vista.')">🔊</button></td><td><span class="ipa">/diˈpɛn.de dai ˈpun.ti di ˈvi.sta/</span><br><span class="pronuncia-guia">(Di-PÊN-de dái PÚN-ti di VÍS-ta)</span></td><td>Depende dos pontos de vista.</td></tr>
+    <tr><td>36. Capisco cosa intendi, però non condivido. <button class="audio-button" onclick="playAudio('Capisco cosa intendi, però non condivido.')">🔊</button></td><td><span class="ipa">/kaˈpi.sko ˈkɔ.za inˈtɛn.di peˈrɔ non kon.diˈvi.do/</span><br><span class="pronuncia-guia">(Ca-PÍS-co CÓ-za in-TÊN-di, pe-RÓ non con-di-VÍ-do)</span></td><td>Entendo o que você quer dizer, porém não compartilho (da opinião).</td></tr>
+    <tr><td>37. Mi hai convinto. <button class="audio-button" onclick="playAudio('Mi hai convinto.')">🔊</button></td><td><span class="ipa">/mi ˈai konˈvin.to/</span><br><span class="pronuncia-guia">(Mi ái con-VÍN-to)</span></td><td>Você me convenceu.</td></tr>
+    <tr><td>38. Rimango della mia opinione. <button class="audio-button" onclick="playAudio('Rimango della mia opinione.')">🔊</button></td><td><span class="ipa">/riˈmaŋ.ɡo ˈdel.la ˈmi.a o.piˈnjo.ne/</span><br><span class="pronuncia-guia">(Ri-MÁN-go DÉL-la MÍ-a o-pi-NIÔ-ne)</span></td><td>Continuo com a minha opinião.</td></tr>
+    <tr><td>39. In conclusione, possiamo dire che... <button class="audio-button" onclick="playAudio('In conclusione, possiamo dire che...')">🔊</button></td><td><span class="ipa">/in kon.kluˈzjo.ne posˈsja.mo ˈdi.re ke/</span><br><span class="pronuncia-guia">(In con-clu-ZIÔ-ne, pos-SIÁ-mo DÍ-re ke...)</span></td><td>Em conclusão, podemos dizer que...</td></tr>
+    <tr><td>40. Mettiamola così: siamo d'accordo sul fatto di non essere d'accordo. <button class="audio-button" onclick="playAudio('Mettiamola così: siamo d\'accordo sul fatto di non essere d\'accordo.')">🔊</button></td><td><span class="ipa">/metˈtja.mo.la koˈsi ˈsja.mo dakˈkɔr.do sul ˈfat.to di non ˈɛs.se.re dakˈkɔr.do/</span><br><span class="pronuncia-guia">(Met-tiá-mo-la co-ZÍ: siá-mo dak-CÓR-do sul FÁT-to di non ÉS-se-re dak-CÓR-do)</span></td><td>Vamos colocar desta forma: concordamos em discordar.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: L'Influenza dei Social Media</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Oggi vorrei parlare dell'influenza dei social media sulla nostra società. Secondo me, questo è uno degli argomenti più importanti dell'attualità. Da un lato, i social network hanno dei vantaggi indiscutibili. Per esempio, ci permettono di rimanere in contatto con amici e parenti lontani. Penso anche che siano uno strumento potentissimo per diffondere informazioni e organizzare movimenti sociali. D'altra parte, però, non sono d'accordo con chi dice che portano solo benefici. Credo che ci siano anche molti svantaggi. Uno dei problemi principali è la diffusione di notizie false. Inoltre, mi sembra che l'uso eccessivo dei social possa creare dipendenza e problemi di autostima, specialmente tra i giovani. In conclusione, credo che la tecnologia sia uno strumento neutro; il risultato, buono o cattivo, dipende sempre da come la usiamo.
+</p>
+<p><strong>Pergunta:</strong> Qual é a opinião final do autor sobre os social media?</p>
+<ol type="A">
+  <li>Sono completamente negativi e dovrebbero essere evitati.</li>
+  <li>Sono solo positivi e hanno migliorato ogni aspetto della nostra vita.</li>
+  <li>Sono uno strumento neutro, e il loro impatto (positivo o negativo) dipende dal nostro uso.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete a frase para expressar sua opinião: "_________ me, il film era un po' noioso."</li>
+    <li>Como você diria "Eu concordo" de forma formal a um professor? -> "_________ ragione, professore."</li>
+    <li>Complete a frase para discordar educadamente: "Capisco, _________ io la vedo diversamente."</li>
+    <li>Traduza para o italiano: "Na minha opinião, a situação é grave."</li>
+    <li>Escolha a expressão correta: "È proprio vero! (Sono d'accordo / Non sono d'accordo)."</li>
+    <li>Complete a frase para expressar uma opinião com dúvida: "_________ che questa sia la scelta giusta."</li>
+    <li>Traduza para o italiano: "Não concordo nem um pouco."</li>
+    <li>Escolha a frase que expressa um acordo forte: "Non credo. / Hai proprio ragione!"</li>
+    <li>Complete a frase: "_________ me, questa è la soluzione migliore."</li>
+    <li>Traduza para o italiano: "Sim, porém temos que considerar os custos."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `Z`</h4>
+  <p>Na aula 5, vimos a diferença entre os dois sons do `Z`. Vamos revisar e aplicar ao vocabulário de hoje.</p>
+  <ul>
+    <li><strong>Z Sonoro (som de /dz/):</strong> É vibrante.
+      <ul>
+        <li>Ex: organiz<strong>z</strong>are (or-ga-ni-DZÁ-re), me<strong>z</strong>zo (MÉ-dzo - meio).</li>
+      </ul>
+    </li>
+    <li><strong>Z Surdo (som de /ts/):</strong> É seco e rápido.
+      <ul>
+        <li>Ex: informa<strong>z</strong>ione (in-for-ma-TSIÔ-ne), solu<strong>z</strong>ione (so-lu-TSIÔ-ne), gra<strong>z</strong>ie (GRÁ-tsie).</li>
+      </ul>
+    </li>
+  </ul>
+   <p>A pronúncia correta de palavras como `organizzazione` (/or.ɡa.nid.dzatˈtsjo.ne/) mostra um controle avançado da fonética, pois contém ambos os sons!</p>
+</div>
+
+<!-- Expressões Culturali -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Polemica</h4>
+  <p>Os italianos são famosos por sua paixão e expressividade, e isso se reflete no amor por um bom debate, que muitas vezes se transforma em uma <strong>"polemica"</strong>. A "polemica" é uma controvérsia, uma discussão acalorada sobre um tema, seja ele política, futebol ou até mesmo a receita de um prato. Longe de ser sempre negativa, a "polemica" é vista como uma parte vital do discurso público. Os jornais e programas de TV prosperam com elas. Participar de uma "polemica" (de forma educada, claro) e defender seu ponto de vista com argumentos fortes é uma característica muito italiana. Significa que você se importa com o assunto e tem uma opinião. Portanto, não tenha medo de discordar, faz parte da cultura!</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Para <strong>expressar uma opinião</strong>, use expressões como <em>Secondo me..., Per me..., Penso che...</em>.</li>
+  <li>Para <strong>concordar</strong>, use <em>Sono d'accordo, Hai ragione, È vero</em>.</li>
+  <li>Para <strong>discordar</strong>, use <em>Non sono d'accordo, Non credo, Sì, però...</em></li>
+  <li>Dominar estas expressões é fundamental para participar de debates e interações sociais no nível B2.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Escreva um pequeno parágrafo (pelo menos 3 frases) dando sua opinião sobre a televisão. Na primeira frase, expresse seu ponto de vista. Na segunda, concorde com um ponto positivo. Na terceira, discorde de algo ou apresente um ponto negativo. Exemplo: <em>"Secondo me, la televisione tradizionale sta perdendo importanza. Sono d'accordo che ci sono ancora dei programmi interessanti, però non mi piace la troppa pubblicità."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Sono uno strumento neutro, e il loro impatto (positivo o negativo) dipende dal nostro uso.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Secondo</li>
+    <li>Ha</li>
+    <li>però</li>
+    <li>Secondo me, la situazione è grave.</li>
+    <li>Sono d'accordo</li>
+    <li>Mi sembra / Credo / Penso</li>
+    <li>Non sono per niente d'accordo.</li>
+    <li>Hai proprio ragione!</li>
+    <li>Per</li>
+    <li>Sì, però dobbiamo considerare i costi.</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
